@@ -23,3 +23,15 @@ A C++ application that implements a custom **Linked List** structure to process,
 1. **Clone the repo:**
    ```bash
    git clone [https://github.com/TuUsuario/european-cities-data-manager.git](https://github.com/TuUsuario/european-cities-data-manager.git)
+## ⚠️ Importante: Ubicación del Dataset
+Para que el programa funcione correctamente, el archivo `EuropeCities.csv` **debe estar en la misma carpeta que el ejecutable** generado después de compilar. 
+
+Si decides mover el archivo `.csv` a otra carpeta (como `/data`), deberás proporcionar la ruta completa cuando el programa te lo solicite, o modificar la ruta en el código fuente.
+
+**Estructura recomendada para ejecución:**
+.
+├── main.cpp
+├── EuropeCities.csv
+├── LinkedList.h
+├── Node.h
+└── NodeVT.h
