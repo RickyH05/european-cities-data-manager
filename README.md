@@ -35,3 +35,11 @@ Si decides mover el archivo `.csv` a otra carpeta (como `/data`), deberás propo
 ├── LinkedList.h
 ├── Node.h
 └── NodeVT.h
+
+## 🛠️ Compilation and Execution
+
+Since the project is organized into folders, use the following command to compile from the root directory:
+
+```bash
+g++ -I include src/main.cpp -o city_manager
+
